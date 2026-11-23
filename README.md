@@ -1,5 +1,9 @@
 # Alignment Research
 
+[Conditional Optimality](https://standardgalactic.github.io/alignment/conditional-optimality.pdf)
+
+* [The Hidden Trapdoors of Optimization Math](https://standardgalactic.github.io/alignment/conditional-optimality-oscilloscope.html)
+
 [Software Degradation](https://standardgalactic.github.io/alignment/software-degradation.pdf)
 
 * [How AI Code Degrades Software Quality](https://standardgalactic.github.io/alignment/software-degradation-oscilloscope.html)
@@ -36,7 +40,7 @@ Why AI Metrics Hide Human Suffering
 
 [The Manufacture of Significance](https://standardgalactic.github.io/alignment/retroscope/manufacture-of-significance.pdf)
 
-* [How AI Agents Sway Human Judgment](https://standardgalactic.github.io/alignment/retroscope/) — *Audio Overview*
+* [How AI Agents Sway Human Judgement](https://standardgalactic.github.io/alignment/retroscope/) — *Audio Overview*
 
 [Notes Left on a Shared Board](https://standardgalactic.github.io/alignment/notes-left-on-a-shared-board.pdf)
 
