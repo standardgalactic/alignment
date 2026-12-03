@@ -1,5 +1,13 @@
 # Alignment Research
 
+[The Preservation of Corrective Processes](https://standardgalactic.github.io/alignment/corrective-processes.pdf)
+
+* [Why Facts Fail Without Corrective Processes](https://standardgalactic.github.io/alignment/corrective-processes-oscilloscope.html)
+
+[The Infantilization of Artificial Intelligence](https://standardgalactic.github.io/alignment/infantilization.pdf)
+
+* [Why Powerful Machines Hide Behind Cartoons](https://standardgalactic.github.io/alignment/infantilization-oscilloscope.html)
+
 [Conditional Optimality](https://standardgalactic.github.io/alignment/conditional-optimality.pdf)
 
 * [The Hidden Trapdoors of Optimization Math](https://standardgalactic.github.io/alignment/conditional-optimality-oscilloscope.html)
